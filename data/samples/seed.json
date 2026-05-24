@@ -1,0 +1,49 @@
+{
+  "shows": [
+    {
+      "id": "show-1",
+      "slug": "majlis-tech",
+      "title": "Majlis Tech",
+      "language": "ar"
+    },
+    {
+      "id": "show-2",
+      "slug": "desert-signals",
+      "title": "Desert Signals",
+      "language": "en"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "ep-1",
+      "show_slug": "majlis-tech",
+      "title": "حلقة تجريبية",
+      "duration": 12,
+      "audio": "demo-tone.wav"
+    },
+    {
+      "id": "ep-2",
+      "show_slug": "desert-signals",
+      "title": "Pilot",
+      "duration": 15,
+      "audio": "silence.wav"
+    }
+  ],
+  "votes": [
+    {
+      "member": "m1",
+      "proposal": "prop-1",
+      "choice": "yes"
+    },
+    {
+      "member": "m2",
+      "proposal": "prop-1",
+      "choice": "yes"
+    },
+    {
+      "member": "m3",
+      "proposal": "prop-1",
+      "choice": "no"
+    }
+  ]
+}

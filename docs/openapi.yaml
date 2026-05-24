@@ -1,0 +1,75 @@
+openapi: "3.1.0"
+info:
+  title: "Rawi API"
+  version: "0.1.0"
+  description: "Creator-controlled podcast publishing and cooperative discovery infrastructure."
+servers:
+  -
+    url: "http://localhost:8000"
+paths:
+  /health:
+    get:
+      summary: "Health check"
+      responses:
+        200:
+          description: "OK"
+  /api/v1/summary:
+    get:
+      summary: "MVP summary"
+      responses:
+        200:
+          description: "Project summary"
+  /api/v1/samples:
+    get:
+      summary: "Synthetic sample data"
+      responses:
+        200:
+          description: "Sample data"
+  /api/v1/demo/run:
+    post:
+      summary: "Run deterministic synthetic demo"
+      responses:
+        200:
+          description: "Demo result"
+  /v1/shows:
+    post:
+      summary: "Mock adapter for POST /v1/shows"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/episodes:
+    post:
+      summary: "Mock adapter for POST /v1/episodes"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/media/finalize:
+    post:
+      summary: "Mock adapter for POST /v1/media/finalize"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/jobs/{id}:
+    get:
+      summary: "Mock adapter for GET /v1/jobs/{id}"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/rss/{showSlug}.xml:
+    get:
+      summary: "Mock adapter for GET /v1/rss/{showSlug}.xml"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/discovery:
+    get:
+      summary: "Mock adapter for GET /v1/discovery"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/proposals/{id}/vote:
+    post:
+      summary: "Mock adapter for POST /v1/proposals/{id}/vote"
+      responses:
+        200:
+          description: "Synthetic mock response"
